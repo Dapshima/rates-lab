@@ -1,6 +1,6 @@
 import numpy as np
 
-rng = np.random.default_rng(42)
+rng = np.random.default_rng(7)
 
 # 100,000 simulated daily P&Ls, GBP. Stub for a real book.
 pnl = rng.normal(loc=2_000, scale=50_000, size=100_000)
