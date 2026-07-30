@@ -7,7 +7,7 @@ rate under Vasicek dynamics. Each step the rate changes by a drift term
 kick `σ√dt·Z`. Validated against Vasicek's closed-form mean, standard
 deviation, and, via a z-score, the fraction of paths ending below zero.
 
-## Validation — four runs
+## Validation - four runs
 Two starting rates by two path counts. Every simulated statistic lands on its
 closed-form target; estimates tighten toward the target as paths increase
 (the 1/√N law), while the "lowest ever" figure stays an unstable anecdote.
@@ -47,9 +47,9 @@ erases as fast as the dice inject, reaching equilibrium at σ/√(2a). The
 five-year std sitting at 99% of that ceiling is that equilibrium,
 photographed.
 
-## Verdict — negative rates: feature in sign, bug in depth
+## Verdict - negative rates: feature in sign, bug in depth
 Allowing negative rates at all is honest, not a defect. The ECB (−0.5%) and
-SNB (−0.75%) sat below zero for six years (2015 to 2021), and a model
+SNB (-0.75%) sat below zero for six years (2015 to 2021), and a model
 forbidding negatives could not have priced that world. My r0 = −1% run showed
 the model behaving sensibly below zero; the band hauled a fully-underwater
 ensemble back to +3.6%, with only 0.82% still negative at five years. Nothing
