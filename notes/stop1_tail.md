@@ -15,4 +15,4 @@ ES stablest (averages 1,000 samples). Extremum never committee-grade at any N. E
 Normal's worst-in-400-years ≈ 4.4σ. Real fixed income: 8–10σ within a decade (gilts '22, USTs Mar '20). Normal-based ES is **too optimistic**; the dangerous direction.
 
 ## Why Vasicek next
-Two separate problems: wrong tail *shape* (A) and no *mechanism* (B). Vasicek fixes B, not A; its increments are Gaussian. Its value: a chassis. Fat tails, jumps, stochastic vol become *installable*; and P&L gets *causes* (attribution), which assumed distributions can never give. s
+Two separate problems: wrong tail *shape* (A) and no *mechanism* (B). Vasicek fixes B, not A; its increments are Gaussian. Its value: a chassis. Fat tails, jumps, stochastic vol become *installable*; and P&L gets *causes* (attribution), which assumed distributions can never give.
